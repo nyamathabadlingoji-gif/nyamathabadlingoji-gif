@@ -5,7 +5,7 @@
 ### 🚀 Software Engineer Aspirant · 🤖 AI & GenAI Enthusiast · 🛡️ Cyber Security Student
 
 [![Email](https://img.shields.io/badge/Email-nyamathabadlingoji%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nyamathabadlingoji@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nyamthabadlingoji)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nyamathabadlingoji-gif)
 
 > ⭐ *"Code. Learn. Build. Repeat."*
 
@@ -152,11 +152,11 @@ timeline
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nyamthabadlingoji&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nyamathabadlingoji-gif&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nyamthabadlingoji&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nyamathabadlingoji-gif&layout=compact&theme=tokyonight&hide_border=true)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=nyamthabadlingoji&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=nyamathabadlingoji-gif&theme=tokyonight&hide_border=true)
 
 </div>
 
@@ -166,7 +166,7 @@ timeline
 
 <div align="center">
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=nyamthabadlingoji&theme=tokyonight&no-frame=true&row=1&column=7)
+![Trophies](https://github-profile-trophy.vercel.app/?username=nyamathabadlingoji-gif&theme=tokyonight&no-frame=true&row=1&column=7)
 
 </div>
 
@@ -192,12 +192,12 @@ timeline
 <div align="center">
 
 [![Email](https://img.shields.io/badge/📧%20Email%20Me-D14836?style=for-the-badge)](mailto:nyamathabadlingoji@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nyamthabadlingoji)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nyamthabadlingoji)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nyamathabadlingoji-gif)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nyamathabadlingoji-gif)
 
 ---
 
-![Visitor Count](https://komarev.com/ghpvc/?username=nyamthabadlingoji&color=6366f1&style=for-the-badge&label=Profile+Views)
+![Visitor Count](https://komarev.com/ghpvc/?username=nyamathabadlingoji-gif&color=6366f1&style=for-the-badge&label=Profile+Views)
 
 *💡 Open to internship opportunities, collaborations, and building cool things together!*
 
